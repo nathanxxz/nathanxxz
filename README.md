@@ -68,7 +68,6 @@ Supported students in Object-Oriented Programming and Algorithms courses.
   <img src="./assets/typescript.svg" width="48" height="48" alt="typescript" />
   <img src="./assets/javascript.svg" width="48" height="48" alt="javascript" />
   <img src="./assets/dart.svg" width="48" height="48" alt="dart" />
-  <img src="./assets/csharp.svg" width="48" height="48" alt="csharp" />
 </p>
 
 ### Front-End
