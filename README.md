@@ -27,7 +27,6 @@ Currently, I work as a Full Stack Developer on an **access control system integr
 * Software Architecture
 * Full Stack Development
 * React, Java, Spring Boot and FastAPI
-* C#, ASP.NET, Blazor and SQL Server
 * Flutter and Dart
 * AI-assisted development
 * System Design
@@ -58,21 +57,6 @@ Supported students in Object-Oriented Programming and Algorithms courses.
 
 ## Featured Projects
 
-### Institutional Document Delivery System
-
-A system, **already in production**, for sending institutional documents. It is integrated with the university's access control platform, reusing its users and data.
-
-**Stack:** Full Stack, API Integration, System Integration
-
-### Natural Disaster Risk Analysis
-
-A project focused on analyzing natural disaster risks using Python and Flask.
-
-**Stack:** Python, Flask, AI/ML exploration
-
-Selected to represent coursework at a university event.
-
----
 
 ## Tech Stack
 
@@ -93,8 +77,6 @@ Selected to represent coursework at a university event.
   <img src="./assets/react.svg" width="48" height="48" alt="react" />
   <img src="./assets/nextjs.svg" width="48" height="48" alt="nextjs" />
   <img src="./assets/vite.svg" width="48" height="48" alt="vite" />
-  <img src="./assets/angular.svg" width="48" height="48" alt="angular" />
-  <img src="./assets/blazor.svg" width="48" height="48" alt="blazor" />
   <img src="./assets/html.svg" width="48" height="48" alt="html" />
   <img src="./assets/css.svg" width="48" height="48" alt="css" />
   <img src="./assets/tailwind.svg" width="48" height="48" alt="tailwind" />
@@ -104,12 +86,9 @@ Selected to represent coursework at a university event.
 
 <p>
   <img src="./assets/spring.svg" width="48" height="48" alt="spring" />
-  <img src="./assets/dotnet.svg" width="48" height="48" alt="dotnet" />
   <img src="./assets/fastapi.svg" width="48" height="48" alt="fastapi" />
-  <img src="./assets/flask.svg" width="48" height="48" alt="flask" />
   <img src="./assets/nodejs.svg" width="48" height="48" alt="nodejs" />
   <img src="./assets/nestjs.svg" width="48" height="48" alt="nestjs" />
-  <img src="./assets/django.svg" width="48" height="48" alt="django" />
 </p>
 
 ### Mobile
@@ -125,7 +104,6 @@ Selected to represent coursework at a university event.
   <img src="./assets/mysql.svg" width="48" height="48" alt="mysql" />
   <img src="./assets/mongodb.svg" width="48" height="48" alt="mongodb" />
   <img src="./assets/redis.svg" width="48" height="48" alt="redis" />
-  <img src="./assets/supabase.svg" width="48" height="48" alt="supabase" />
   <img src="./assets/sqlserver.svg" width="48" height="48" alt="sqlserver" />
 </p>
 
